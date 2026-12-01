@@ -10,7 +10,7 @@ The current Phase 2 scope is v6 Q=11-only with nine frozen candidates. Its Q=11 
 ## Reproducible setup
 
 ```bash
-git clone --recurse-submodules https://github.com/huhu3126137582-design/minimind-v-compression-bounds.git
+git clone --recurse-submodules https://github.com/orbit-nomad/minimind-v-compression-bounds.git
 cd minimind-v-compression-bounds
 python3.11 -m venv .venv
 source .venv/bin/activate
